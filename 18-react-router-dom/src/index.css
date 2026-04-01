@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+color: white;
+
+
+}
+body{
+
+  background-color: black;
+}
+
+.nav{
+  display: flex;
+  align-items: center;
+  padding: 20px 40px;
+  justify-content: space-between;
+  background-color: rgb(43, 42, 42);
+}
+.nav img{
+  width: 70px;
+  height: 70px;
+}
+.nav div{
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
